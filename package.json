@@ -27,18 +27,18 @@
         "dotenv": "^18.0.10",
         "nanoid": "^6.0.2",
         "quick.db": "^9.1.7",
-        "tsx": "^4.19.3",
+        "tsx": "^4.23.16",
         "uWebSockets.js": "github:uNetworking/uWebSockets.js#v20.71.0"
     },
     "devDependencies": {
         "@types/node": "^22.14.1",
         "@types/node-fetch": "^2.6.11",
-        "@typescript-eslint/eslint-plugin": "^8.31.0",
+        "@typescript-eslint/eslint-plugin": "^8.76.0",
         "@typescript-eslint/parser": "^8.31.0",
-        "eslint": "^10.15.0",
-        "eslint-config-prettier": "^10.1.2",
+        "eslint": "^10.17.0",
+        "eslint-config-prettier": "^10.2.0",
         "node-fetch": "^3.3.2",
-        "prettier": "^3.5.3",
+        "prettier": "^3.10.3",
         "typescript": "^5.8.3"
     }
 }
